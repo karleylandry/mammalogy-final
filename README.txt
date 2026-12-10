@@ -1,0 +1,1 @@
+Upload index.html, manifest.webmanifest, sw.js and both PNG icons to the root of a static HTTPS site (e.g. GitHub Pages). Open its URL in Safari, Share > Add to Home Screen. Open online first to cache the app. Decks are not synced; import your existing CSV or transfer a device backup. No deck is included. For updates, replace hosted files and increment the cache name in sw.js.
